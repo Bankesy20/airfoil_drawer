@@ -1,0 +1,153 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0f1115;
+  color: #e6e6e6;
+}
+
+.topbar {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #22262e;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.topbar .subtitle {
+  color: #888;
+  font-size: 13px;
+}
+
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  min-height: 0;
+}
+
+.editor-wrap {
+  position: relative;
+  min-height: 0;
+}
+
+.editor-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: #131620;
+  user-select: none;
+  touch-action: none;
+}
+
+.panel {
+  border-left: 1px solid #22262e;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: #12141a;
+}
+
+.panel h2 {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9aa0ad;
+  font-weight: 600;
+}
+
+.panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #c8ccd4;
+}
+
+.panel label b {
+  color: #fff;
+  font-weight: 600;
+}
+
+.panel label.checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel label.checkbox-row input {
+  width: auto;
+}
+
+.panel input[type="range"] {
+  width: 100%;
+}
+
+.panel select {
+  background: #1a1d26;
+  color: #e6e6e6;
+  border: 1px solid #2b2f3a;
+  border-radius: 4px;
+  padding: 4px 6px;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.panel button {
+  background: #1f2430;
+  color: #e6e6e6;
+  border: 1px solid #2b2f3a;
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.panel button:hover {
+  background: #272d3c;
+}
+
+.panel .hint {
+  font-size: 12px;
+  color: #8a8f9a;
+  margin: 8px 0 0 0;
+  line-height: 1.45;
+}
+
+.panel kbd {
+  background: #2a2f3a;
+  border: 1px solid #3a4050;
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  padding: 0 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+}
+
+.coords-box {
+  background: #0b0d13;
+  border: 1px solid #22262e;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #c2c6cf;
+  max-height: 320px;
+  overflow-y: auto;
+  white-space: pre;
+  margin: 0;
+}
