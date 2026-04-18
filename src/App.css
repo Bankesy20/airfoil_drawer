@@ -101,6 +101,85 @@
   padding: 4px 6px;
 }
 
+.panel input.text {
+  background: #1a1d26;
+  color: #e6e6e6;
+  border: 1px solid #2b2f3a;
+  border-radius: 4px;
+  padding: 4px 6px;
+}
+
+.panel .grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.plots {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.plot {
+  border: 1px solid #22262e;
+  border-radius: 6px;
+  background: #0b0d13;
+  padding: 8px;
+}
+
+.plot-title {
+  font-size: 12px;
+  color: #c8ccd4;
+  margin-bottom: 6px;
+}
+
+.plot-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #0f1115;
+  border-radius: 4px;
+}
+
+.plot-axes {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #8a8f9a;
+  margin-top: 6px;
+}
+
+.plot-legend {
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  color: #8a8f9a;
+  margin-top: 6px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 14px;
+  height: 2px;
+  display: inline-block;
+  border-radius: 2px;
+}
+
+.swatch-base {
+  background: #ffd166;
+}
+
+.swatch-edit {
+  background: #3b6dff;
+}
+
 .btn-row {
   display: flex;
   flex-wrap: wrap;
